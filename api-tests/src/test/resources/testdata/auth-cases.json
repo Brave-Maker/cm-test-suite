@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "title": "未登录访问项目列表返回401",
+    "method": "GET",
+    "path": "/api/project/list",
+    "headers": null,
+    "params": "?pageNum=1&pageSize=10",
+    "expected": "{\"statusCode\":401,\"code\":401}"
+  },
+  {
+    "id": 2,
+    "title": "用户注册成功",
+    "method": "POST",
+    "path": "/api/auth/register",
+    "headers": "{\"Content-Type\":\"application/json\"}",
+    "params": "{\"username\":\"${username}\",\"password\":\"${password}\",\"realName\":\"${realName}\"}",
+    "expected": "{\"statusCode\":200,\"code\":200}",
+    "extractInfo": "{\"token\":\"data.token\",\"userId\":\"data.userInfo.userId\"}"
+  },
+  {
+    "id": 3,
+    "title": "重复用户名注册失败",
+    "method": "POST",
+    "path": "/api/auth/register",
+    "headers": "{\"Content-Type\":\"application/json\"}",
+    "params": "{\"username\":\"${username}\",\"password\":\"${password}\",\"realName\":\"${realName}\"}",
+    "expected": "{\"statusCode\":200,\"code\":400}"
+  },
+  {
+    "id": 4,
+    "title": "用户登录成功",
+    "method": "POST",
+    "path": "/api/auth/login",
+    "headers": "{\"Content-Type\":\"application/json\"}",
+    "params": "{\"username\":\"${username}\",\"password\":\"${password}\"}",
+    "expected": "{\"statusCode\":200,\"code\":200}",
+    "extractInfo": "{\"token\":\"data.token\"}"
+  },
+  {
+    "id": 5,
+    "title": "错误密码登录失败",
+    "method": "POST",
+    "path": "/api/auth/login",
+    "headers": "{\"Content-Type\":\"application/json\"}",
+    "params": "{\"username\":\"${username}\",\"password\":\"${badPassword}\"}",
+    "expected": "{\"statusCode\":200,\"code\":400}"
+  },
+  {
+    "id": 6,
+    "title": "查询用户列表成功",
+    "method": "GET",
+    "path": "/api/user/list",
+    "headers": "{\"Authorization\":\"Bearer ${token}\"}",
+    "params": null,
+    "expected": "{\"statusCode\":200,\"code\":200}"
+  }
+]

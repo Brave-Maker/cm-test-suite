@@ -1,0 +1,14 @@
+com\casemanager\ui\util\ScreenshotUtil.class
+com\casemanager\ui\util\TestDataUtil.class
+com\casemanager\ui\testcases\AuthValidationTest.class
+com\casemanager\ui\common\BaseTest.class
+com\casemanager\ui\listener\TestResultListener.class
+com\casemanager\ui\pages\LoginPage.class
+com\casemanager\ui\pages\ProjectDetailPage.class
+com\casemanager\ui\common\TestContext.class
+com\casemanager\ui\util\ConfigUtil.class
+com\casemanager\ui\pages\ProjectManagePage.class
+com\casemanager\ui\pages\RegisterPage.class
+com\casemanager\ui\common\BasePage.class
+com\casemanager\ui\pages\LayoutPage.class
+com\casemanager\ui\testcases\CaseManagerUiFlowTest.class

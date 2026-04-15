@@ -1,0 +1,13 @@
+com\casemanager\api\util\CaseDataLoader$1.class
+com\casemanager\api\testcases\AuthApiTest.class
+com\casemanager\api\model\CaseData.class
+com\casemanager\api\util\CaseDataLoader.class
+com\casemanager\api\common\BaseApiTest$1.class
+com\casemanager\api\util\ConfigUtil.class
+com\casemanager\api\util\RandomDataUtil.class
+com\casemanager\api\common\Environment.class
+com\casemanager\api\testcases\CleanupApiTest.class
+com\casemanager\api\testcases\CaseApiTest.class
+com\casemanager\api\testcases\FolderApiTest.class
+com\casemanager\api\common\BaseApiTest.class
+com\casemanager\api\testcases\ProjectApiTest.class

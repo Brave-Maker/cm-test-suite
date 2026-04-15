@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="4" total="32" passed="28" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-14T19:52:23 CST" name="CaseManager API Test Suite" finished-at="2026-04-14T19:52:26 CST" duration-ms="2794">
+    <groups>
+      <group name="folder">
+        <method signature="FolderApiTest.folderFlow(com.casemanager.api.model.CaseData)[pri:0, instance:com.casemanager.api.testcases.FolderApiTest@4b0d79fc]" name="folderFlow" class="com.casemanager.api.testcases.FolderApiTest"/>
+      </group> <!-- folder -->
+      <group name="cleanup">
+        <method signature="CleanupApiTest.cleanupFlow(com.casemanager.api.model.CaseData)[pri:0, instance:com.casemanager.api.testcases.CleanupApiTest@428640fa]" name="cleanupFlow" class="com.casemanager.api.testcases.CleanupApiTest"/>
+      </group> <!-- cleanup -->
+      <group name="auth">
+        <method signature="AuthApiTest.authFlow(com.casemanager.api.model.CaseData)[pri:0, instance:com.casemanager.api.testcases.AuthApiTest@54a7079e]" name="authFlow" class="com.casemanager.api.testcases.AuthApiTest"/>
+      </group> <!-- auth -->
+      <group name="project">
+        <method signature="ProjectApiTest.projectFlow(com.casemanager.api.model.CaseData)[pri:0, instance:com.casemanager.api.testcases.ProjectApiTest@55634720]" name="projectFlow" class="com.casemanager.api.testcases.ProjectApiTest"/>
+      </group> <!-- project -->
+      <group name="case">
+        <method signature="CaseApiTest.caseFlow(com.casemanager.api.model.CaseData)[pri:0, instance:com.casemanager.api.testcases.CaseApiTest@4c1909a3]" name="caseFlow" class="com.casemanager.api.testcases.CaseApiTest"/>
+      </group> <!-- case -->
+    </groups>
+    <test started-at="2026-04-14T19:52:23 CST" name="CaseManager API" finished-at="2026-04-14T19:52:26 CST" duration-ms="2794">
+      <class name="com.casemanager.api.testcases.CleanupApiTest">
+        <test-method signature="cleanupFlow(com.casemanager.api.model.CaseData)[pri:0, instance:com.casemanager.api.testcases.CleanupApiTest@428640fa]" started-at="2026-04-14T19:52:25 CST" name="cleanupFlow" data-provider="cleanupCases" depends-on-groups="case" finished-at="2026-04-14T19:52:26 CST" duration-ms="60" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[com.casemanager.api.model.CaseData@19fd43da]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cleanupFlow -->
+        <test-method signature="cleanupFlow(com.casemanager.api.model.CaseData)[pri:0, instance:com.casemanager.api.testcases.CleanupApiTest@428640fa]" started-at="2026-04-14T19:52:26 CST" name="cleanupFlow" data-provider="cleanupCases" depends-on-groups="case" finished-at="2026-04-14T19:52:26 CST" duration-ms="61" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[com.casemanager.api.model.CaseData@61ffd148]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cleanupFlow -->
+        <test-method signature="cleanupFlow(com.casemanager.api.model.CaseData)[pri:0, instance:com.casemanager.api.testcases.CleanupApiTest@428640fa]" started-at="2026-04-14T19:52:26 CST" name="cleanupFlow" data-provider="cleanupCases" depends-on-groups="case" finished-at="2026-04-14T19:52:26 CST" duration-ms="52" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[com.casemanager.api.model.CaseData@576b7c74]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cleanupFlow -->
+        <test-method signature="cleanupFlow(com.casemanager.api.model.CaseData)[pri:0, instance:com.casemanager.api.testcases.CleanupApiTest@428640fa]" started-at="2026-04-14T19:52:26 CST" name="cleanupFlow" data-provider="cleanupCases" depends-on-groups="case" finished-at="2026-04-14T19:52:26 CST" duration-ms="46" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[com.casemanager.api.model.CaseData@61ff6a49]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cleanupFlow -->
+        <test-method signature="cleanupFlow(com.casemanager.api.model.CaseData)[pri:0, instance:com.casemanager.api.testcases.CleanupApiTest@428640fa]" started-at="2026-04-14T19:52:26 CST" name="cleanupFlow" data-provider="cleanupCases" depends-on-groups="case" finished-at="2026-04-14T19:52:26 CST" duration-ms="56" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[com.casemanager.api.model.CaseData@7bbfc5ff]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cleanupFlow -->
+        <test-method signature="cleanupFlow(com.casemanager.api.model.CaseData)[pri:0, instance:com.casemanager.api.testcases.CleanupApiTest@428640fa]" started-at="2026-04-14T19:52:26 CST" name="cleanupFlow" data-provider="cleanupCases" depends-on-groups="case" finished-at="2026-04-14T19:52:26 CST" duration-ms="44" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[com.casemanager.api.model.CaseData@60cb1ed6]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cleanupFlow -->
+        <test-method signature="cleanupFlow(com.casemanager.api.model.CaseData)[pri:0, instance:com.casemanager.api.testcases.CleanupApiTest@428640fa]" started-at="2026-04-14T19:52:26 CST" name="cleanupFlow" data-provider="cleanupCases" depends-on-groups="case" finished-at="2026-04-14T19:52:26 CST" duration-ms="37" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[com.casemanager.api.model.CaseData@3bfae028]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cleanupFlow -->
+      </class> <!-- com.casemanager.api.testcases.CleanupApiTest -->
+      <class name="com.casemanager.api.testcases.ProjectApiTest">
+        <test-method signature="projectFlow(com.casemanager.api.model.CaseData)[pri:0, instance:com.casemanager.api.testcases.ProjectApiTest@55634720]" started-at="2026-04-14T19:52:25 CST" name="projectFlow" data-provider="projectCases" depends-on-groups="auth" finished-at="2026-04-14T19:52:25 CST" duration-ms="46" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[com.casemanager.api.model.CaseData@1ff15a50]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- projectFlow -->
+        <test-method signature="projectFlow(com.casemanager.api.model.CaseData)[pri:0, instance:com.casemanager.api.testcases.ProjectApiTest@55634720]" started-at="2026-04-14T19:52:25 CST" name="projectFlow" data-provider="projectCases" depends-on-groups="auth" finished-at="2026-04-14T19:52:25 CST" duration-ms="41" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[com.casemanager.api.model.CaseData@45b32dfe]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- projectFlow -->
+        <test-method signature="projectFlow(com.casemanager.api.model.CaseData)[pri:0, instance:com.casemanager.api.testcases.ProjectApiTest@55634720]" started-at="2026-04-14T19:52:25 CST" name="projectFlow" data-provider="projectCases" depends-on-groups="auth" finished-at="2026-04-14T19:52:25 CST" duration-ms="71" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[com.casemanager.api.model.CaseData@7bdf61ad]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- projectFlow -->
+        <test-method signature="projectFlow(com.casemanager.api.model.CaseData)[pri:0, instance:com.casemanager.api.testcases.ProjectApiTest@55634720]" started-at="2026-04-14T19:52:25 CST" name="projectFlow" data-provider="projectCases" depends-on-groups="auth" finished-at="2026-04-14T19:52:25 CST" duration-ms="47" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[com.casemanager.api.model.CaseData@2a7d9b41]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- projectFlow -->
+        <test-method signature="projectFlow(com.casemanager.api.model.CaseData)[pri:0, instance:com.casemanager.api.testcases.ProjectApiTest@55634720]" started-at="2026-04-14T19:52:25 CST" name="projectFlow" data-provider="projectCases" depends-on-groups="auth" finished-at="2026-04-14T19:52:25 CST" duration-ms="53" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[com.casemanager.api.model.CaseData@47272cd3]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- projectFlow -->
+        <test-method signature="projectFlow(com.casemanager.api.model.CaseData)[pri:0, instance:com.casemanager.api.testcases.ProjectApiTest@55634720]" started-at="2026-04-14T19:52:25 CST" name="projectFlow" data-provider="projectCases" depends-on-groups="auth" finished-at="2026-04-14T19:52:25 CST" duration-ms="42" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[com.casemanager.api.model.CaseData@1a01d7f0]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- projectFlow -->
+      </class> <!-- com.casemanager.api.testcases.ProjectApiTest -->
+      <class name="com.casemanager.api.testcases.AuthApiTest">
+        <test-method is-config="true" signature="initSuiteData()[pri:0, instance:com.casemanager.api.testcases.AuthApiTest@54a7079e]" started-at="2026-04-14T19:52:23 CST" name="initSuiteData" finished-at="2026-04-14T19:52:23 CST" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initSuiteData -->
+        <test-method signature="authFlow(com.casemanager.api.model.CaseData)[pri:0, instance:com.casemanager.api.testcases.AuthApiTest@54a7079e]" started-at="2026-04-14T19:52:23 CST" name="authFlow" data-provider="authCases" finished-at="2026-04-14T19:52:25 CST" duration-ms="1373" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[com.casemanager.api.model.CaseData@53b7f657]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- authFlow -->
+        <test-method signature="authFlow(com.casemanager.api.model.CaseData)[pri:0, instance:com.casemanager.api.testcases.AuthApiTest@54a7079e]" started-at="2026-04-14T19:52:25 CST" name="authFlow" data-provider="authCases" finished-at="2026-04-14T19:52:25 CST" duration-ms="95" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[com.casemanager.api.model.CaseData@d499c13]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- authFlow -->
+        <test-method signature="authFlow(com.casemanager.api.model.CaseData)[pri:0, instance:com.casemanager.api.testcases.AuthApiTest@54a7079e]" started-at="2026-04-14T19:52:25 CST" name="authFlow" data-provider="authCases" finished-at="2026-04-14T19:52:25 CST" duration-ms="23" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[com.casemanager.api.model.CaseData@106b014e]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- authFlow -->
+        <test-method signature="authFlow(com.casemanager.api.model.CaseData)[pri:0, instance:com.casemanager.api.testcases.AuthApiTest@54a7079e]" started-at="2026-04-14T19:52:25 CST" name="authFlow" data-provider="authCases" finished-at="2026-04-14T19:52:25 CST" duration-ms="31" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[com.casemanager.api.model.CaseData@60ed12e8]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- authFlow -->
+        <test-method signature="authFlow(com.casemanager.api.model.CaseData)[pri:0, instance:com.casemanager.api.testcases.AuthApiTest@54a7079e]" started-at="2026-04-14T19:52:25 CST" name="authFlow" data-provider="authCases" finished-at="2026-04-14T19:52:25 CST" duration-ms="21" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[com.casemanager.api.model.CaseData@5b39a3e6]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- authFlow -->
+        <test-method signature="authFlow(com.casemanager.api.model.CaseData)[pri:0, instance:com.casemanager.api.testcases.AuthApiTest@54a7079e]" started-at="2026-04-14T19:52:25 CST" name="authFlow" data-provider="authCases" finished-at="2026-04-14T19:52:25 CST" duration-ms="26" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[com.casemanager.api.model.CaseData@67d32a54]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- authFlow -->
+      </class> <!-- com.casemanager.api.testcases.AuthApiTest -->
+      <class name="com.casemanager.api.testcases.FolderApiTest">
+        <test-method signature="folderFlow(com.casemanager.api.model.CaseData)[pri:0, instance:com.casemanager.api.testcases.FolderApiTest@4b0d79fc]" started-at="2026-04-14T19:52:25 CST" name="folderFlow" data-provider="folderCases" depends-on-groups="project" finished-at="2026-04-14T19:52:25 CST" duration-ms="47" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[com.casemanager.api.model.CaseData@2a02e34b]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- folderFlow -->
+        <test-method signature="folderFlow(com.casemanager.api.model.CaseData)[pri:0, instance:com.casemanager.api.testcases.FolderApiTest@4b0d79fc]" started-at="2026-04-14T19:52:25 CST" name="folderFlow" data-provider="folderCases" depends-on-groups="project" finished-at="2026-04-14T19:52:25 CST" duration-ms="41" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[com.casemanager.api.model.CaseData@574059d5]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- folderFlow -->
+        <test-method signature="folderFlow(com.casemanager.api.model.CaseData)[pri:0, instance:com.casemanager.api.testcases.FolderApiTest@4b0d79fc]" started-at="2026-04-14T19:52:25 CST" name="folderFlow" data-provider="folderCases" depends-on-groups="project" finished-at="2026-04-14T19:52:25 CST" duration-ms="52" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[com.casemanager.api.model.CaseData@8a6631b]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- folderFlow -->
+        <test-method signature="folderFlow(com.casemanager.api.model.CaseData)[pri:0, instance:com.casemanager.api.testcases.FolderApiTest@4b0d79fc]" started-at="2026-04-14T19:52:25 CST" name="folderFlow" data-provider="folderCases" depends-on-groups="project" finished-at="2026-04-14T19:52:25 CST" duration-ms="40" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[com.casemanager.api.model.CaseData@56b8aaf1]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- folderFlow -->
+        <test-method signature="folderFlow(com.casemanager.api.model.CaseData)[pri:0, instance:com.casemanager.api.testcases.FolderApiTest@4b0d79fc]" started-at="2026-04-14T19:52:25 CST" name="folderFlow" data-provider="folderCases" depends-on-groups="project" finished-at="2026-04-14T19:52:25 CST" duration-ms="33" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[com.casemanager.api.model.CaseData@16a5c7e4]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- folderFlow -->
+      </class> <!-- com.casemanager.api.testcases.FolderApiTest -->
+      <class name="com.casemanager.api.testcases.CaseApiTest">
+        <test-method signature="caseFlow(com.casemanager.api.model.CaseData)[pri:0, instance:com.casemanager.api.testcases.CaseApiTest@4c1909a3]" started-at="2026-04-14T19:52:25 CST" name="caseFlow" data-provider="caseCases" depends-on-groups="folder" finished-at="2026-04-14T19:52:25 CST" duration-ms="89" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[com.casemanager.api.model.CaseData@526e8108]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- caseFlow -->
+        <test-method signature="caseFlow(com.casemanager.api.model.CaseData)[pri:0, instance:com.casemanager.api.testcases.CaseApiTest@4c1909a3]" started-at="2026-04-14T19:52:25 CST" name="caseFlow" data-provider="caseCases" depends-on-groups="folder" finished-at="2026-04-14T19:52:25 CST" duration-ms="31" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[com.casemanager.api.model.CaseData@52559a69]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- caseFlow -->
+        <test-method signature="caseFlow(com.casemanager.api.model.CaseData)[pri:0, instance:com.casemanager.api.testcases.CaseApiTest@4c1909a3]" started-at="2026-04-14T19:52:25 CST" name="caseFlow" data-provider="caseCases" depends-on-groups="folder" finished-at="2026-04-14T19:52:25 CST" duration-ms="55" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[com.casemanager.api.model.CaseData@72543547]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- caseFlow -->
+        <test-method signature="caseFlow(com.casemanager.api.model.CaseData)[pri:0, instance:com.casemanager.api.testcases.CaseApiTest@4c1909a3]" started-at="2026-04-14T19:52:25 CST" name="caseFlow" data-provider="caseCases" depends-on-groups="folder" finished-at="2026-04-14T19:52:25 CST" duration-ms="60" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[com.casemanager.api.model.CaseData@738d37fc]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- caseFlow -->
+      </class> <!-- com.casemanager.api.testcases.CaseApiTest -->
+    </test> <!-- CaseManager API -->
+  </suite> <!-- CaseManager API Test Suite -->
+</testng-results>

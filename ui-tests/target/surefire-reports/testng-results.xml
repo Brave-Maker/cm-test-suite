@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-14T20:19:10 CST" name="CaseManager UI Test Suite" finished-at="2026-04-14T20:19:35 CST" duration-ms="24606">
+    <groups>
+    </groups>
+    <test started-at="2026-04-14T20:19:10 CST" name="CaseManager UI" finished-at="2026-04-14T20:19:35 CST" duration-ms="24606">
+      <class name="com.casemanager.ui.testcases.AuthValidationTest">
+        <test-method is-config="true" signature="setUpDriver()[pri:0, instance:com.casemanager.ui.testcases.AuthValidationTest@1189dd52]" started-at="2026-04-14T20:19:10 CST" name="setUpDriver" finished-at="2026-04-14T20:19:11 CST" duration-ms="961" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpDriver -->
+        <test-method signature="loginFormValidationShouldShowRequiredMessages()[pri:0, instance:com.casemanager.ui.testcases.AuthValidationTest@1189dd52]" started-at="2026-04-14T20:19:11 CST" name="loginFormValidationShouldShowRequiredMessages" finished-at="2026-04-14T20:19:12 CST" duration-ms="763" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginFormValidationShouldShowRequiredMessages -->
+        <test-method is-config="true" signature="tearDownDriver()[pri:0, instance:com.casemanager.ui.testcases.AuthValidationTest@1189dd52]" started-at="2026-04-14T20:19:12 CST" name="tearDownDriver" finished-at="2026-04-14T20:19:12 CST" duration-ms="110" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownDriver -->
+      </class> <!-- com.casemanager.ui.testcases.AuthValidationTest -->
+      <class name="com.casemanager.ui.testcases.CaseManagerUiFlowTest">
+        <test-method is-config="true" signature="setUpDriver()[pri:0, instance:com.casemanager.ui.testcases.CaseManagerUiFlowTest@35e2d654]" started-at="2026-04-14T20:19:12 CST" name="setUpDriver" finished-at="2026-04-14T20:19:13 CST" duration-ms="650" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpDriver -->
+        <test-method is-config="true" signature="prepareData()[pri:0, instance:com.casemanager.ui.testcases.CaseManagerUiFlowTest@35e2d654]" started-at="2026-04-14T20:19:13 CST" name="prepareData" finished-at="2026-04-14T20:19:13 CST" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- prepareData -->
+        <test-method signature="registerShouldSucceedAndRedirectToProjectPage()[pri:1, instance:com.casemanager.ui.testcases.CaseManagerUiFlowTest@35e2d654]" started-at="2026-04-14T20:19:13 CST" name="registerShouldSucceedAndRedirectToProjectPage" finished-at="2026-04-14T20:19:14 CST" duration-ms="1485" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registerShouldSucceedAndRedirectToProjectPage -->
+        <test-method signature="logoutThenLoginShouldSucceed()[pri:2, instance:com.casemanager.ui.testcases.CaseManagerUiFlowTest@35e2d654]" started-at="2026-04-14T20:19:14 CST" name="logoutThenLoginShouldSucceed" finished-at="2026-04-14T20:19:16 CST" depends-on-methods="com.casemanager.ui.testcases.CaseManagerUiFlowTest.registerShouldSucceedAndRedirectToProjectPage" duration-ms="1415" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutThenLoginShouldSucceed -->
+        <test-method signature="createProjectShouldSucceed()[pri:3, instance:com.casemanager.ui.testcases.CaseManagerUiFlowTest@35e2d654]" started-at="2026-04-14T20:19:16 CST" name="createProjectShouldSucceed" finished-at="2026-04-14T20:19:19 CST" depends-on-methods="com.casemanager.ui.testcases.CaseManagerUiFlowTest.logoutThenLoginShouldSucceed" duration-ms="3335" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createProjectShouldSucceed -->
+        <test-method signature="createFolderAndCaseShouldSucceed()[pri:4, instance:com.casemanager.ui.testcases.CaseManagerUiFlowTest@35e2d654]" started-at="2026-04-14T20:19:19 CST" name="createFolderAndCaseShouldSucceed" finished-at="2026-04-14T20:19:26 CST" depends-on-methods="com.casemanager.ui.testcases.CaseManagerUiFlowTest.createProjectShouldSucceed" duration-ms="7470" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createFolderAndCaseShouldSucceed -->
+        <test-method signature="cleanupAndLogoutShouldSucceed()[pri:5, instance:com.casemanager.ui.testcases.CaseManagerUiFlowTest@35e2d654]" started-at="2026-04-14T20:19:26 CST" name="cleanupAndLogoutShouldSucceed" finished-at="2026-04-14T20:19:35 CST" depends-on-methods="com.casemanager.ui.testcases.CaseManagerUiFlowTest.createFolderAndCaseShouldSucceed" duration-ms="8110" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cleanupAndLogoutShouldSucceed -->
+        <test-method is-config="true" signature="tearDownDriver()[pri:0, instance:com.casemanager.ui.testcases.CaseManagerUiFlowTest@35e2d654]" started-at="2026-04-14T20:19:35 CST" name="tearDownDriver" finished-at="2026-04-14T20:19:35 CST" duration-ms="262" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownDriver -->
+      </class> <!-- com.casemanager.ui.testcases.CaseManagerUiFlowTest -->
+    </test> <!-- CaseManager UI -->
+  </suite> <!-- CaseManager UI Test Suite -->
+</testng-results>

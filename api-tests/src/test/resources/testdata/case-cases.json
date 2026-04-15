@@ -1,0 +1,39 @@
+[
+  {
+    "id": 301,
+    "title": "创建用例成功",
+    "method": "POST",
+    "path": "/api/case/create",
+    "headers": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer ${token}\"}",
+    "params": "{\"projectId\":\"${projectId}\",\"caseName\":\"${caseName}\",\"caseCode\":\"${caseCode}\",\"folderId\":\"${folderId}\",\"caseLevel\":2}",
+    "expected": "{\"statusCode\":200,\"code\":200}",
+    "extractInfo": "{\"caseId\":\"data\"}"
+  },
+  {
+    "id": 302,
+    "title": "同项目下重复用例编号创建失败",
+    "method": "POST",
+    "path": "/api/case/create",
+    "headers": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer ${token}\"}",
+    "params": "{\"projectId\":\"${projectId}\",\"caseName\":\"${caseName}\",\"caseCode\":\"${caseCode}\",\"folderId\":\"${folderId}\",\"caseLevel\":2}",
+    "expected": "{\"statusCode\":200,\"code\":400}"
+  },
+  {
+    "id": 303,
+    "title": "查询用例详情成功",
+    "method": "GET",
+    "path": "/api/case/${caseId}",
+    "headers": "{\"Authorization\":\"Bearer ${token}\"}",
+    "params": null,
+    "expected": "{\"statusCode\":200,\"code\":200,\"data.caseId\":\"${caseId}\",\"data.caseName\":\"${caseName}\",\"data.folderPath\":\"/${renamedFolderName}\"}"
+  },
+  {
+    "id": 304,
+    "title": "查询用例列表成功",
+    "method": "GET",
+    "path": "/api/case/list",
+    "headers": "{\"Authorization\":\"Bearer ${token}\"}",
+    "params": "?pageNum=1&pageSize=10&projectId=${projectId}&caseName=${caseName}",
+    "expected": "{\"statusCode\":200,\"code\":200,\"data.list[0].caseId\":\"${caseId}\"}"
+  }
+]

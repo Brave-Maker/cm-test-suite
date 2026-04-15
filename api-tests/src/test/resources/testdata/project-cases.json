@@ -1,0 +1,57 @@
+[
+  {
+    "id": 101,
+    "title": "创建项目成功",
+    "method": "POST",
+    "path": "/api/project/create",
+    "headers": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer ${token}\"}",
+    "params": "{\"projectName\":\"${projectName}\",\"projectDesc\":\"${projectDesc}\",\"maintainerIdList\":[\"${userId}\"]}",
+    "expected": "{\"statusCode\":200,\"code\":200}",
+    "extractInfo": "{\"projectId\":\"data\"}"
+  },
+  {
+    "id": 102,
+    "title": "项目名称重复创建失败",
+    "method": "POST",
+    "path": "/api/project/create",
+    "headers": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer ${token}\"}",
+    "params": "{\"projectName\":\"${projectName}\",\"projectDesc\":\"${projectDesc}\",\"maintainerIdList\":[\"${userId}\"]}",
+    "expected": "{\"statusCode\":200,\"code\":400}"
+  },
+  {
+    "id": 103,
+    "title": "查询项目列表成功",
+    "method": "GET",
+    "path": "/api/project/list",
+    "headers": "{\"Authorization\":\"Bearer ${token}\"}",
+    "params": "?pageNum=1&pageSize=10&projectName=${projectName}",
+    "expected": "{\"statusCode\":200,\"code\":200,\"data.list[0].projectId\":\"${projectId}\"}"
+  },
+  {
+    "id": 104,
+    "title": "查询项目详情成功",
+    "method": "GET",
+    "path": "/api/project/${projectId}",
+    "headers": "{\"Authorization\":\"Bearer ${token}\"}",
+    "params": null,
+    "expected": "{\"statusCode\":200,\"code\":200,\"data.projectId\":\"${projectId}\",\"data.projectName\":\"${projectName}\"}"
+  },
+  {
+    "id": 105,
+    "title": "更新项目成功",
+    "method": "PUT",
+    "path": "/api/project/update",
+    "headers": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer ${token}\"}",
+    "params": "{\"projectId\":\"${projectId}\",\"projectName\":\"${updatedProjectName}\",\"projectDesc\":\"${updatedProjectDesc}\",\"maintainerIdList\":[\"${userId}\"]}",
+    "expected": "{\"statusCode\":200,\"code\":200}"
+  },
+  {
+    "id": 106,
+    "title": "更新后查询项目详情成功",
+    "method": "GET",
+    "path": "/api/project/${projectId}",
+    "headers": "{\"Authorization\":\"Bearer ${token}\"}",
+    "params": null,
+    "expected": "{\"statusCode\":200,\"code\":200,\"data.projectName\":\"${updatedProjectName}\"}"
+  }
+]

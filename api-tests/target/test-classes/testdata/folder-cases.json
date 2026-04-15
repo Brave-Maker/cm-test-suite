@@ -1,0 +1,48 @@
+[
+  {
+    "id": 201,
+    "title": "创建根目录成功",
+    "method": "POST",
+    "path": "/api/folder/create",
+    "headers": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer ${token}\"}",
+    "params": "{\"projectId\":\"${projectId}\",\"folderName\":\"${folderName}\"}",
+    "expected": "{\"statusCode\":200,\"code\":200}",
+    "extractInfo": "{\"folderId\":\"data\"}"
+  },
+  {
+    "id": 202,
+    "title": "当前实现允许创建同名根目录",
+    "method": "POST",
+    "path": "/api/folder/create",
+    "headers": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer ${token}\"}",
+    "params": "{\"projectId\":\"${projectId}\",\"folderName\":\"${folderName}\"}",
+    "expected": "{\"statusCode\":200,\"code\":200}"
+  },
+  {
+    "id": 203,
+    "title": "目录树查询成功",
+    "method": "GET",
+    "path": "/api/folder/tree",
+    "headers": "{\"Authorization\":\"Bearer ${token}\"}",
+    "params": "?projectId=${projectId}",
+    "expected": "{\"statusCode\":200,\"code\":200,\"data[0].id\":\"f-${folderId}\",\"data[0].label\":\"${folderName}\"}"
+  },
+  {
+    "id": 204,
+    "title": "重命名目录成功",
+    "method": "PUT",
+    "path": "/api/folder/${folderId}",
+    "headers": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer ${token}\"}",
+    "params": "{\"folderName\":\"${renamedFolderName}\"}",
+    "expected": "{\"statusCode\":200,\"code\":200}"
+  },
+  {
+    "id": 205,
+    "title": "重命名后目录树查询成功",
+    "method": "GET",
+    "path": "/api/folder/tree",
+    "headers": "{\"Authorization\":\"Bearer ${token}\"}",
+    "params": "?projectId=${projectId}",
+    "expected": "{\"statusCode\":200,\"code\":200,\"bodyContains\":\"${renamedFolderName}\"}"
+  }
+]

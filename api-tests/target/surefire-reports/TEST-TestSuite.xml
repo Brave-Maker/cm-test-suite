@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="3.454" tests="28" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="GBK"/>
+    <property name="java.class.path" value="D:\Java-learning\CaseManager\API_UI_Testing\CaseManager_API_Testing\target\test-classes;D:\Java-learning\CaseManager\API_UI_Testing\CaseManager_API_Testing\target\classes;C:\Users\48009\.m2\repository\io\rest-assured\rest-assured\4.4.0\rest-assured-4.4.0.jar;C:\Users\48009\.m2\repository\org\codehaus\groovy\groovy\3.0.8\groovy-3.0.8.jar;C:\Users\48009\.m2\repository\org\codehaus\groovy\groovy-xml\3.0.8\groovy-xml-3.0.8.jar;C:\Users\48009\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\48009\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\48009\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\48009\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\48009\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\48009\.m2\repository\org\hamcrest\hamcrest\2.1\hamcrest-2.1.jar;C:\Users\48009\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\48009\.m2\repository\io\rest-assured\json-path\4.4.0\json-path-4.4.0.jar;C:\Users\48009\.m2\repository\org\codehaus\groovy\groovy-json\3.0.8\groovy-json-3.0.8.jar;C:\Users\48009\.m2\repository\io\rest-assured\rest-assured-common\4.4.0\rest-assured-common-4.4.0.jar;C:\Users\48009\.m2\repository\io\rest-assured\xml-path\4.4.0\xml-path-4.4.0.jar;C:\Users\48009\.m2\repository\org\apache\commons\commons-lang3\3.11\commons-lang3-3.11.jar;C:\Users\48009\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\2.3.3\jakarta.xml.bind-api-2.3.3.jar;C:\Users\48009\.m2\repository\jakarta\activation\jakarta.activation-api\1.2.2\jakarta.activation-api-1.2.2.jar;C:\Users\48009\.m2\repository\com\sun\xml\bind\jaxb-impl\2.3.3\jaxb-impl-2.3.3.jar;C:\Users\48009\.m2\repository\org\testng\testng\7.7.1\testng-7.7.1.jar;C:\Users\48009\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\48009\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\48009\.m2\repository\org\webjars\jquery\3.6.1\jquery-3.6.1.jar;C:\Users\48009\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.16.1\jackson-databind-2.16.1.jar;C:\Users\48009\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.16.1\jackson-annotations-2.16.1.jar;C:\Users\48009\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.16.1\jackson-core-2.16.1.jar;C:\Users\48009\.m2\repository\org\slf4j\slf4j-simple\1.7.36\slf4j-simple-1.7.36.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Shanghai"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="CN"/>
+    <property name="sun.boot.library.path" value="D:\Java\bin"/>
+    <property name="sun.java.command" value="C:\Users\48009\AppData\Local\Temp\surefire15419967002151417228\surefirebooter-20260414195222781_3.jar C:\Users\48009\AppData\Local\Temp\surefire15419967002151417228 2026-04-14T19-52-22_622-jvmRun1 surefire-20260414195222781_1tmp surefire_0-20260414195222781_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="D:\Java-learning\CaseManager\API_UI_Testing\CaseManager_API_Testing\target\test-classes;D:\Java-learning\CaseManager\API_UI_Testing\CaseManager_API_Testing\target\classes;C:\Users\48009\.m2\repository\io\rest-assured\rest-assured\4.4.0\rest-assured-4.4.0.jar;C:\Users\48009\.m2\repository\org\codehaus\groovy\groovy\3.0.8\groovy-3.0.8.jar;C:\Users\48009\.m2\repository\org\codehaus\groovy\groovy-xml\3.0.8\groovy-xml-3.0.8.jar;C:\Users\48009\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\48009\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\48009\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\48009\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\48009\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\48009\.m2\repository\org\hamcrest\hamcrest\2.1\hamcrest-2.1.jar;C:\Users\48009\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\48009\.m2\repository\io\rest-assured\json-path\4.4.0\json-path-4.4.0.jar;C:\Users\48009\.m2\repository\org\codehaus\groovy\groovy-json\3.0.8\groovy-json-3.0.8.jar;C:\Users\48009\.m2\repository\io\rest-assured\rest-assured-common\4.4.0\rest-assured-common-4.4.0.jar;C:\Users\48009\.m2\repository\io\rest-assured\xml-path\4.4.0\xml-path-4.4.0.jar;C:\Users\48009\.m2\repository\org\apache\commons\commons-lang3\3.11\commons-lang3-3.11.jar;C:\Users\48009\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\2.3.3\jakarta.xml.bind-api-2.3.3.jar;C:\Users\48009\.m2\repository\jakarta\activation\jakarta.activation-api\1.2.2\jakarta.activation-api-1.2.2.jar;C:\Users\48009\.m2\repository\com\sun\xml\bind\jaxb-impl\2.3.3\jaxb-impl-2.3.3.jar;C:\Users\48009\.m2\repository\org\testng\testng\7.7.1\testng-7.7.1.jar;C:\Users\48009\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\48009\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\48009\.m2\repository\org\webjars\jquery\3.6.1\jquery-3.6.1.jar;C:\Users\48009\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.16.1\jackson-databind-2.16.1.jar;C:\Users\48009\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.16.1\jackson-annotations-2.16.1.jar;C:\Users\48009\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.16.1\jackson-core-2.16.1.jar;C:\Users\48009\.m2\repository\org\slf4j\slf4j-simple\1.7.36\slf4j-simple-1.7.36.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\48009"/>
+    <property name="user.language" value="zh"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-07-15"/>
+    <property name="java.home" value="D:\Java"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="D:\Java-learning\CaseManager\API_UI_Testing\CaseManager_API_Testing"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\48009\AppData\Local\Temp\surefire15419967002151417228\surefirebooter-20260414195222781_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.8+12-LTS-250"/>
+    <property name="user.name" value="48009"/>
+    <property name="stdout.encoding" value="GBK"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\48009\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\48009\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.8"/>
+    <property name="user.dir" value="D:\Java-learning\CaseManager\API_UI_Testing\CaseManager_API_Testing"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="GBK"/>
+    <property name="java.library.path" value="D:\Java\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\48009\.codex\tmp\arg0\codex-arg0daZJH7;C:\Users\48009\AppData\Roaming\npm\node_modules\@openai\codex\node_modules\@openai\codex-win32-x64\vendor\x86_64-pc-windows-msvc\path;D:\anaconda3;D:\anaconda3\Library\mingw-w64\bin;D:\anaconda3\Library\usr\bin;D:\anaconda3\Library\bin;D:\anaconda3\Scripts;D:\anaconda3\bin;D:\anaconda3\condabin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.2\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.2\libnvvp;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files\dotnet;C:\Program Files\Git\cmd;D:\XFTP;C:\Program Files\NVIDIA Corporation\Nsight Compute 2023.2.2;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Windows\System32\Wbem;C:\Program Files\TortoiseGit\bin;D:\ffmpeg-7.1.1-essentials_build\bin;D:\Tools;D:\nodejs;D:\Python\Scripts;D:\Python;C:\Users\48009\AppData\Local\Programs\Python\Launcher;C:\Users\48009\AppData\Local\Microsoft\WindowsApps;D:\PyCharm 2024.2.3\bin;D:\anaconda3;D:\anaconda3\Scripts;D:\anaconda3\Library\bin;D:\Microsoft VS Code\bin;D:\texlive\2025\bin\windows;D:\JetBrains\IntelliJ IDEA 2025.3.2\bin;D:\Kiro\bin;C:\Users\48009\AppData\Roaming\npm;D:\MySQL\mysql-8.4.8-winx64\bin;D:\Tools\apache-maven-3.9.14\bin;D:\jmeter\bin;D:\Fiddler;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="GBK"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="21.0.8+12-LTS-250"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="authFlow[com.casemanager.api.model.CaseData@53b7f657](1)" classname="com.casemanager.api.testcases.AuthApiTest" time="1.375">
+    <system-out><![CDATA[========== CASE START ==========
+ID: 1
+TITLE: 未登录访问项目列表返回401
+METHOD: GET
+URL: http://127.0.0.1:8081/api/project/list
+HEADERS: null
+PARAMS: ?pageNum=1&pageSize=10
+STATUS: 401
+BODY: {"code":401,"msg":"未登录，请先登录","data":null}
+========== CASE END ==========
+]]></system-out>
+  </testcase>
+  <testcase name="authFlow[com.casemanager.api.model.CaseData@d499c13](2)" classname="com.casemanager.api.testcases.AuthApiTest" time="0.096">
+    <system-out><![CDATA[========== CASE START ==========
+ID: 2
+TITLE: 用户注册成功
+METHOD: POST
+URL: http://127.0.0.1:8081/api/auth/register
+HEADERS: {"Content-Type":"application/json"}
+PARAMS: {"username":"api_user_20260414195223","password":"Test@1234","realName":"API Tester"}
+STATUS: 200
+BODY: {"code":200,"msg":"注册成功","data":{"token":"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhcGlfdXNlcl8yMDI2MDQxNDE5NTIyMyIsInVpZCI6MjA0NDAyMDk0OTI5Nzg1MjQxOCwiaWF0IjoxNzc2MTY3NTQ1LCJleHAiOjE3NzYxNzQ3NDV9.0rnZQ-n5cfTj6cIFhaTu060biCDnlwDcS2hXpVy2Sxk","refreshToken":"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhcGlfdXNlcl8yMDI2MDQxNDE5NTIyMyIsInVpZCI6MjA0NDAyMDk0OTI5Nzg1MjQxOCwiaWF0IjoxNzc2MTY3NTQ1LCJleHAiOjE3NzYxNzQ3NDV9.0rnZQ-n5cfTj6cIFhaTu060biCDnlwDcS2hXpVy2Sxk","expiresIn":7200,"userInfo":{"userId":"2044020949297852418","username":"api_user_20260414195223","realName":"API Tester","roles":["user"],"permissions":["*:*:*"]}}}
+EXTRACT token=eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhcGlfdXNlcl8yMDI2MDQxNDE5NTIyMyIsInVpZCI6MjA0NDAyMDk0OTI5Nzg1MjQxOCwiaWF0IjoxNzc2MTY3NTQ1LCJleHAiOjE3NzYxNzQ3NDV9.0rnZQ-n5cfTj6cIFhaTu060biCDnlwDcS2hXpVy2Sxk
+EXTRACT userId=2044020949297852418
+========== CASE END ==========
+]]></system-out>
+  </testcase>
+  <testcase name="authFlow[com.casemanager.api.model.CaseData@106b014e](3)" classname="com.casemanager.api.testcases.AuthApiTest" time="0.027">
+    <system-out><![CDATA[========== CASE START ==========
+ID: 3
+TITLE: 重复用户名注册失败
+METHOD: POST
+URL: http://127.0.0.1:8081/api/auth/register
+HEADERS: {"Content-Type":"application/json"}
+PARAMS: {"username":"api_user_20260414195223","password":"Test@1234","realName":"API Tester"}
+STATUS: 200
+BODY: {"code":400,"msg":"用户名已存在","data":null}
+========== CASE END ==========
+]]></system-out>
+  </testcase>
+  <testcase name="authFlow[com.casemanager.api.model.CaseData@60ed12e8](4)" classname="com.casemanager.api.testcases.AuthApiTest" time="0.036">
+    <system-out><![CDATA[========== CASE START ==========
+ID: 4
+TITLE: 用户登录成功
+METHOD: POST
+URL: http://127.0.0.1:8081/api/auth/login
+HEADERS: {"Content-Type":"application/json"}
+PARAMS: {"username":"api_user_20260414195223","password":"Test@1234"}
+STATUS: 200
+BODY: {"code":200,"msg":"登录成功","data":{"token":"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhcGlfdXNlcl8yMDI2MDQxNDE5NTIyMyIsInVpZCI6MjA0NDAyMDk0OTI5Nzg1MjQxOCwiaWF0IjoxNzc2MTY3NTQ1LCJleHAiOjE3NzYxNzQ3NDV9.0rnZQ-n5cfTj6cIFhaTu060biCDnlwDcS2hXpVy2Sxk","refreshToken":"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhcGlfdXNlcl8yMDI2MDQxNDE5NTIyMyIsInVpZCI6MjA0NDAyMDk0OTI5Nzg1MjQxOCwiaWF0IjoxNzc2MTY3NTQ1LCJleHAiOjE3NzYxNzQ3NDV9.0rnZQ-n5cfTj6cIFhaTu060biCDnlwDcS2hXpVy2Sxk","expiresIn":7200,"userInfo":{"userId":"2044020949297852418","username":"api_user_20260414195223","realName":"API Tester","roles":["user"],"permissions":["*:*:*"]}}}
+EXTRACT token=eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhcGlfdXNlcl8yMDI2MDQxNDE5NTIyMyIsInVpZCI6MjA0NDAyMDk0OTI5Nzg1MjQxOCwiaWF0IjoxNzc2MTY3NTQ1LCJleHAiOjE3NzYxNzQ3NDV9.0rnZQ-n5cfTj6cIFhaTu060biCDnlwDcS2hXpVy2Sxk
+========== CASE END ==========
+]]></system-out>
+  </testcase>
+  <testcase name="authFlow[com.casemanager.api.model.CaseData@5b39a3e6](5)" classname="com.casemanager.api.testcases.AuthApiTest" time="0.023">
+    <system-out><![CDATA[========== CASE START ==========
+ID: 5
+TITLE: 错误密码登录失败
+METHOD: POST
+URL: http://127.0.0.1:8081/api/auth/login
+HEADERS: {"Content-Type":"application/json"}
+PARAMS: {"username":"api_user_20260414195223","password":"wrong_password"}
+STATUS: 200
+BODY: {"code":400,"msg":"用户名或密码错误","data":null}
+========== CASE END ==========
+]]></system-out>
+  </testcase>
+  <testcase name="authFlow[com.casemanager.api.model.CaseData@67d32a54](6)" classname="com.casemanager.api.testcases.AuthApiTest" time="0.026">
+    <system-out><![CDATA[========== CASE START ==========
+ID: 6
+TITLE: 查询用户列表成功
+METHOD: GET
+URL: http://127.0.0.1:8081/api/user/list
+HEADERS: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhcGlfdXNlcl8yMDI2MDQxNDE5NTIyMyIsInVpZCI6MjA0NDAyMDk0OTI5Nzg1MjQxOCwiaWF0IjoxNzc2MTY3NTQ1LCJleHAiOjE3NzYxNzQ3NDV9.0rnZQ-n5cfTj6cIFhaTu060biCDnlwDcS2hXpVy2Sxk"}
+PARAMS: null
+STATUS: 200
+BODY: {"code":200,"msg":"操作成功","data":[{"userId":"2044020628509093889","username":"api_user_20260414195106","realName":"API Tester"},{"userId":"2044020825196785666","username":"api_user_20260414195154","realName":"API Tester"},{"userId":"2044020949297852418","username":"api_user_20260414195223","realName":"API Tester"},{"userId":"2043863959019917314","username":"debug_user_1","realName":"debug"},{"userId":"2043864531924082689","username":"debug_user_2","realName":"debug"},{"userId":"2043866517822214146","username":"debug_user_3","realName":"debug"},{"userId":"2043868972890951682","username":"liuyong","realName":"liuyong"},{"userId":"2043868009887141889","username":"play_user_5","realName":"play"}]}
+========== CASE END ==========
+]]></system-out>
+  </testcase>
+  <testcase name="projectFlow[com.casemanager.api.model.CaseData@1ff15a50](1)" classname="com.casemanager.api.testcases.ProjectApiTest" time="0.046">
+    <system-out><![CDATA[========== CASE START ==========
+ID: 101
+TITLE: 创建项目成功
+METHOD: POST
+URL: http://127.0.0.1:8081/api/project/create
+HEADERS: {"Content-Type":"application/json","Authorization":"Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhcGlfdXNlcl8yMDI2MDQxNDE5NTIyMyIsInVpZCI6MjA0NDAyMDk0OTI5Nzg1MjQxOCwiaWF0IjoxNzc2MTY3NTQ1LCJleHAiOjE3NzYxNzQ3NDV9.0rnZQ-n5cfTj6cIFhaTu060biCDnlwDcS2hXpVy2Sxk"}
+PARAMS: {"projectName":"AutoProject-20260414195223","projectDesc":"API automated project description","maintainerIdList":["2044020949297852418"]}
+STATUS: 200
+BODY: {"code":200,"msg":"操作成功","data":"2044020950086381569"}
+EXTRACT projectId=2044020950086381569
+========== CASE END ==========
+]]></system-out>
+  </testcase>
+  <testcase name="projectFlow[com.casemanager.api.model.CaseData@45b32dfe](2)" classname="com.casemanager.api.testcases.ProjectApiTest" time="0.037">
+    <system-out><![CDATA[========== CASE START ==========
+ID: 102
+TITLE: 项目名称重复创建失败
+METHOD: POST
+URL: http://127.0.0.1:8081/api/project/create
+HEADERS: {"Content-Type":"application/json","Authorization":"Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhcGlfdXNlcl8yMDI2MDQxNDE5NTIyMyIsInVpZCI6MjA0NDAyMDk0OTI5Nzg1MjQxOCwiaWF0IjoxNzc2MTY3NTQ1LCJleHAiOjE3NzYxNzQ3NDV9.0rnZQ-n5cfTj6cIFhaTu060biCDnlwDcS2hXpVy2Sxk"}
+PARAMS: {"projectName":"AutoProject-20260414195223","projectDesc":"API automated project description","maintainerIdList":["2044020949297852418"]}
+STATUS: 200
+BODY: {"code":400,"msg":"项目名称已存在","data":null}
+========== CASE END ==========
+]]></system-out>
+  </testcase>
+  <testcase name="projectFlow[com.casemanager.api.model.CaseData@7bdf61ad](3)" classname="com.casemanager.api.testcases.ProjectApiTest" time="0.076">
+    <system-out><![CDATA[========== CASE START ==========
+ID: 103
+TITLE: 查询项目列表成功
+METHOD: GET
+URL: http://127.0.0.1:8081/api/project/list
+HEADERS: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhcGlfdXNlcl8yMDI2MDQxNDE5NTIyMyIsInVpZCI6MjA0NDAyMDk0OTI5Nzg1MjQxOCwiaWF0IjoxNzc2MTY3NTQ1LCJleHAiOjE3NzYxNzQ3NDV9.0rnZQ-n5cfTj6cIFhaTu060biCDnlwDcS2hXpVy2Sxk"}
+PARAMS: ?pageNum=1&pageSize=10&projectName=AutoProject-20260414195223
+STATUS: 200
+BODY: {"code":200,"msg":"操作成功","data":{"total":1,"list":[{"projectId":"2044020950086381569","projectName":"AutoProject-20260414195223","projectCode":"7133d9b0a9d64377a72ab2799d3dc4e8","projectDesc":"API automated project description","maintainerList":[{"userId":"2044020949297852418","realName":"API Tester"}],"status":1,"createTime":"2026-04-14 19:52:25"}],"pageNum":1,"pageSize":10,"pages":1}}
+========== CASE END ==========
+]]></system-out>
+  </testcase>
+  <testcase name="projectFlow[com.casemanager.api.model.CaseData@2a7d9b41](4)" classname="com.casemanager.api.testcases.ProjectApiTest" time="0.057">
+    <system-out><![CDATA[========== CASE START ==========
+ID: 104
+TITLE: 查询项目详情成功
+METHOD: GET
+URL: http://127.0.0.1:8081/api/project/2044020950086381569
+HEADERS: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhcGlfdXNlcl8yMDI2MDQxNDE5NTIyMyIsInVpZCI6MjA0NDAyMDk0OTI5Nzg1MjQxOCwiaWF0IjoxNzc2MTY3NTQ1LCJleHAiOjE3NzYxNzQ3NDV9.0rnZQ-n5cfTj6cIFhaTu060biCDnlwDcS2hXpVy2Sxk"}
+PARAMS: null
+STATUS: 200
+BODY: {"code":200,"msg":"操作成功","data":{"projectId":"2044020950086381569","projectName":"AutoProject-20260414195223","projectCode":"7133d9b0a9d64377a72ab2799d3dc4e8","projectDesc":"API automated project description","maintainerList":[{"userId":"2044020949297852418","realName":"API Tester"}],"status":1,"createTime":"2026-04-14 19:52:25"}}
+========== CASE END ==========
+]]></system-out>
+  </testcase>
+  <testcase name="projectFlow[com.casemanager.api.model.CaseData@47272cd3](5)" classname="com.casemanager.api.testcases.ProjectApiTest" time="0.047">
+    <system-out><![CDATA[========== CASE START ==========
+ID: 105
+TITLE: 更新项目成功
+METHOD: PUT
+URL: http://127.0.0.1:8081/api/project/update
+HEADERS: {"Content-Type":"application/json","Authorization":"Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhcGlfdXNlcl8yMDI2MDQxNDE5NTIyMyIsInVpZCI6MjA0NDAyMDk0OTI5Nzg1MjQxOCwiaWF0IjoxNzc2MTY3NTQ1LCJleHAiOjE3NzYxNzQ3NDV9.0rnZQ-n5cfTj6cIFhaTu060biCDnlwDcS2hXpVy2Sxk"}
+PARAMS: {"projectId":"2044020950086381569","projectName":"AutoProjectUpdated-20260414195223","projectDesc":"API automated project description updated","maintainerIdList":["2044020949297852418"]}
+STATUS: 200
+BODY: {"code":200,"msg":"操作成功","data":null}
+========== CASE END ==========
+]]></system-out>
+  </testcase>
+  <testcase name="projectFlow[com.casemanager.api.model.CaseData@1a01d7f0](6)" classname="com.casemanager.api.testcases.ProjectApiTest" time="0.047">
+    <system-out><![CDATA[========== CASE START ==========
+ID: 106
+TITLE: 更新后查询项目详情成功
+METHOD: GET
+URL: http://127.0.0.1:8081/api/project/2044020950086381569
+HEADERS: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhcGlfdXNlcl8yMDI2MDQxNDE5NTIyMyIsInVpZCI6MjA0NDAyMDk0OTI5Nzg1MjQxOCwiaWF0IjoxNzc2MTY3NTQ1LCJleHAiOjE3NzYxNzQ3NDV9.0rnZQ-n5cfTj6cIFhaTu060biCDnlwDcS2hXpVy2Sxk"}
+PARAMS: null
+STATUS: 200
+BODY: {"code":200,"msg":"操作成功","data":{"projectId":"2044020950086381569","projectName":"AutoProjectUpdated-20260414195223","projectCode":"7133d9b0a9d64377a72ab2799d3dc4e8","projectDesc":"API automated project description updated","maintainerList":[{"userId":"2044020949297852418","realName":"API Tester"}],"status":1,"createTime":"2026-04-14 19:52:25"}}
+========== CASE END ==========
+]]></system-out>
+  </testcase>
+  <testcase name="folderFlow[com.casemanager.api.model.CaseData@2a02e34b](1)" classname="com.casemanager.api.testcases.FolderApiTest" time="0.047">
+    <system-out><![CDATA[========== CASE START ==========
+ID: 201
+TITLE: 创建根目录成功
+METHOD: POST
+URL: http://127.0.0.1:8081/api/folder/create
+HEADERS: {"Content-Type":"application/json","Authorization":"Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhcGlfdXNlcl8yMDI2MDQxNDE5NTIyMyIsInVpZCI6MjA0NDAyMDk0OTI5Nzg1MjQxOCwiaWF0IjoxNzc2MTY3NTQ1LCJleHAiOjE3NzYxNzQ3NDV9.0rnZQ-n5cfTj6cIFhaTu060biCDnlwDcS2hXpVy2Sxk"}
+PARAMS: {"projectId":"2044020950086381569","folderName":"RootFolder-20260414195223"}
+STATUS: 200
+BODY: {"code":200,"msg":"操作成功","data":"2044020951478890497"}
+EXTRACT folderId=2044020951478890497
+========== CASE END ==========
+]]></system-out>
+  </testcase>
+  <testcase name="folderFlow[com.casemanager.api.model.CaseData@574059d5](2)" classname="com.casemanager.api.testcases.FolderApiTest" time="0.047">
+    <system-out><![CDATA[========== CASE START ==========
+ID: 202
+TITLE: 当前实现允许创建同名根目录
+METHOD: POST
+URL: http://127.0.0.1:8081/api/folder/create
+HEADERS: {"Content-Type":"application/json","Authorization":"Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhcGlfdXNlcl8yMDI2MDQxNDE5NTIyMyIsInVpZCI6MjA0NDAyMDk0OTI5Nzg1MjQxOCwiaWF0IjoxNzc2MTY3NTQ1LCJleHAiOjE3NzYxNzQ3NDV9.0rnZQ-n5cfTj6cIFhaTu060biCDnlwDcS2hXpVy2Sxk"}
+PARAMS: {"projectId":"2044020950086381569","folderName":"RootFolder-20260414195223"}
+STATUS: 200
+BODY: {"code":200,"msg":"操作成功","data":"2044020951713771521"}
+========== CASE END ==========
+]]></system-out>
+  </testcase>
+  <testcase name="folderFlow[com.casemanager.api.model.CaseData@8a6631b](3)" classname="com.casemanager.api.testcases.FolderApiTest" time="0.049">
+    <system-out><![CDATA[========== CASE START ==========
+ID: 203
+TITLE: 目录树查询成功
+METHOD: GET
+URL: http://127.0.0.1:8081/api/folder/tree
+HEADERS: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhcGlfdXNlcl8yMDI2MDQxNDE5NTIyMyIsInVpZCI6MjA0NDAyMDk0OTI5Nzg1MjQxOCwiaWF0IjoxNzc2MTY3NTQ1LCJleHAiOjE3NzYxNzQ3NDV9.0rnZQ-n5cfTj6cIFhaTu060biCDnlwDcS2hXpVy2Sxk"}
+PARAMS: ?projectId=2044020950086381569
+STATUS: 200
+BODY: {"code":200,"msg":"操作成功","data":[{"id":"f-2044020951478890497","label":"RootFolder-20260414195223","type":"folder","parentId":null,"path":"/RootFolder-20260414195223","caseId":null,"children":[]},{"id":"f-2044020951713771521","label":"RootFolder-20260414195223","type":"folder","parentId":null,"path":"/RootFolder-20260414195223","caseId":null,"children":[]}]}
+========== CASE END ==========
+]]></system-out>
+  </testcase>
+  <testcase name="folderFlow[com.casemanager.api.model.CaseData@56b8aaf1](4)" classname="com.casemanager.api.testcases.FolderApiTest" time="0.037">
+    <system-out><![CDATA[========== CASE START ==========
+ID: 204
+TITLE: 重命名目录成功
+METHOD: PUT
+URL: http://127.0.0.1:8081/api/folder/2044020951478890497
+HEADERS: {"Content-Type":"application/json","Authorization":"Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhcGlfdXNlcl8yMDI2MDQxNDE5NTIyMyIsInVpZCI6MjA0NDAyMDk0OTI5Nzg1MjQxOCwiaWF0IjoxNzc2MTY3NTQ1LCJleHAiOjE3NzYxNzQ3NDV9.0rnZQ-n5cfTj6cIFhaTu060biCDnlwDcS2hXpVy2Sxk"}
+PARAMS: {"folderName":"RootFolderRenamed-20260414195223"}
+STATUS: 200
+BODY: {"code":200,"msg":"操作成功","data":null}
+========== CASE END ==========
+]]></system-out>
+  </testcase>
+  <testcase name="folderFlow[com.casemanager.api.model.CaseData@16a5c7e4](5)" classname="com.casemanager.api.testcases.FolderApiTest" time="0.033">
+    <system-out><![CDATA[========== CASE START ==========
+ID: 205
+TITLE: 重命名后目录树查询成功
+METHOD: GET
+URL: http://127.0.0.1:8081/api/folder/tree
+HEADERS: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhcGlfdXNlcl8yMDI2MDQxNDE5NTIyMyIsInVpZCI6MjA0NDAyMDk0OTI5Nzg1MjQxOCwiaWF0IjoxNzc2MTY3NTQ1LCJleHAiOjE3NzYxNzQ3NDV9.0rnZQ-n5cfTj6cIFhaTu060biCDnlwDcS2hXpVy2Sxk"}
+PARAMS: ?projectId=2044020950086381569
+STATUS: 200
+BODY: {"code":200,"msg":"操作成功","data":[{"id":"f-2044020951713771521","label":"RootFolder-20260414195223","type":"folder","parentId":null,"path":"/RootFolder-20260414195223","caseId":null,"children":[]},{"id":"f-2044020951478890497","label":"RootFolderRenamed-20260414195223","type":"folder","parentId":null,"path":"/RootFolderRenamed-20260414195223","caseId":null,"children":[]}]}
+========== CASE END ==========
+]]></system-out>
+  </testcase>
+  <testcase name="caseFlow[com.casemanager.api.model.CaseData@526e8108](1)" classname="com.casemanager.api.testcases.CaseApiTest" time="0.089">
+    <system-out><![CDATA[========== CASE START ==========
+ID: 301
+TITLE: 创建用例成功
+METHOD: POST
+URL: http://127.0.0.1:8081/api/case/create
+HEADERS: {"Content-Type":"application/json","Authorization":"Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhcGlfdXNlcl8yMDI2MDQxNDE5NTIyMyIsInVpZCI6MjA0NDAyMDk0OTI5Nzg1MjQxOCwiaWF0IjoxNzc2MTY3NTQ1LCJleHAiOjE3NzYxNzQ3NDV9.0rnZQ-n5cfTj6cIFhaTu060biCDnlwDcS2hXpVy2Sxk"}
+PARAMS: {"projectId":"2044020950086381569","caseName":"Case-20260414195223","caseCode":"CASE-20260414195223","folderId":"2044020951478890497","caseLevel":2}
+STATUS: 200
+BODY: {"code":200,"msg":"操作成功","data":"2044020952519077890"}
+EXTRACT caseId=2044020952519077890
+========== CASE END ==========
+]]></system-out>
+  </testcase>
+  <testcase name="caseFlow[com.casemanager.api.model.CaseData@52559a69](2)" classname="com.casemanager.api.testcases.CaseApiTest" time="0.031">
+    <system-out><![CDATA[========== CASE START ==========
+ID: 302
+TITLE: 同项目下重复用例编号创建失败
+METHOD: POST
+URL: http://127.0.0.1:8081/api/case/create
+HEADERS: {"Content-Type":"application/json","Authorization":"Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhcGlfdXNlcl8yMDI2MDQxNDE5NTIyMyIsInVpZCI6MjA0NDAyMDk0OTI5Nzg1MjQxOCwiaWF0IjoxNzc2MTY3NTQ1LCJleHAiOjE3NzYxNzQ3NDV9.0rnZQ-n5cfTj6cIFhaTu060biCDnlwDcS2hXpVy2Sxk"}
+PARAMS: {"projectId":"2044020950086381569","caseName":"Case-20260414195223","caseCode":"CASE-20260414195223","folderId":"2044020951478890497","caseLevel":2}
+STATUS: 200
+BODY: {"code":400,"msg":"项目内用例编号已存在","data":null}
+========== CASE END ==========
+]]></system-out>
+  </testcase>
+  <testcase name="caseFlow[com.casemanager.api.model.CaseData@72543547](3)" classname="com.casemanager.api.testcases.CaseApiTest" time="0.055">
+    <system-out><![CDATA[========== CASE START ==========
+ID: 303
+TITLE: 查询用例详情成功
+METHOD: GET
+URL: http://127.0.0.1:8081/api/case/2044020952519077890
+HEADERS: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhcGlfdXNlcl8yMDI2MDQxNDE5NTIyMyIsInVpZCI6MjA0NDAyMDk0OTI5Nzg1MjQxOCwiaWF0IjoxNzc2MTY3NTQ1LCJleHAiOjE3NzYxNzQ3NDV9.0rnZQ-n5cfTj6cIFhaTu060biCDnlwDcS2hXpVy2Sxk"}
+PARAMS: null
+STATUS: 200
+BODY: {"code":200,"msg":"操作成功","data":{"caseId":"2044020952519077890","projectId":"2044020950086381569","caseName":"Case-20260414195223","caseCode":"CASE-20260414195223","caseLevel":2,"caseStatus":1,"folderPath":"/RootFolderRenamed-20260414195223","mindMapJson":"{\"nodeData\":{\"topic\":\"新用例\",\"id\":\"root\",\"children\":[]}}","createTime":"2026-04-14 19:52:25","updateTime":"2026-04-14 19:52:25"}}
+========== CASE END ==========
+]]></system-out>
+  </testcase>
+  <testcase name="caseFlow[com.casemanager.api.model.CaseData@738d37fc](4)" classname="com.casemanager.api.testcases.CaseApiTest" time="0.062">
+    <system-out><![CDATA[========== CASE START ==========
+ID: 304
+TITLE: 查询用例列表成功
+METHOD: GET
+URL: http://127.0.0.1:8081/api/case/list
+HEADERS: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhcGlfdXNlcl8yMDI2MDQxNDE5NTIyMyIsInVpZCI6MjA0NDAyMDk0OTI5Nzg1MjQxOCwiaWF0IjoxNzc2MTY3NTQ1LCJleHAiOjE3NzYxNzQ3NDV9.0rnZQ-n5cfTj6cIFhaTu060biCDnlwDcS2hXpVy2Sxk"}
+PARAMS: ?pageNum=1&pageSize=10&projectId=2044020950086381569&caseName=Case-20260414195223
+STATUS: 200
+BODY: {"code":200,"msg":"操作成功","data":{"total":1,"list":[{"caseId":"2044020952519077890","projectId":"2044020950086381569","caseName":"Case-20260414195223","caseCode":"CASE-20260414195223","caseLevel":2,"caseStatus":1,"createTime":"2026-04-14 19:52:25","folderPath":"/RootFolderRenamed-20260414195223"}],"pageNum":1,"pageSize":10,"pages":1}}
+========== CASE END ==========
+]]></system-out>
+  </testcase>
+  <testcase name="cleanupFlow[com.casemanager.api.model.CaseData@19fd43da](1)" classname="com.casemanager.api.testcases.CleanupApiTest" time="0.06">
+    <system-out><![CDATA[========== CASE START ==========
+ID: 401
+TITLE: 更新用例成功
+METHOD: PUT
+URL: http://127.0.0.1:8081/api/case/update
+HEADERS: {"Content-Type":"application/json","Authorization":"Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhcGlfdXNlcl8yMDI2MDQxNDE5NTIyMyIsInVpZCI6MjA0NDAyMDk0OTI5Nzg1MjQxOCwiaWF0IjoxNzc2MTY3NTQ1LCJleHAiOjE3NzYxNzQ3NDV9.0rnZQ-n5cfTj6cIFhaTu060biCDnlwDcS2hXpVy2Sxk"}
+PARAMS: {"caseId":"2044020952519077890","caseName":"CaseUpdated-20260414195223"}
+STATUS: 200
+BODY: {"code":200,"msg":"操作成功","data":null}
+========== CASE END ==========
+]]></system-out>
+  </testcase>
+  <testcase name="cleanupFlow[com.casemanager.api.model.CaseData@61ffd148](2)" classname="com.casemanager.api.testcases.CleanupApiTest" time="0.061">
+    <system-out><![CDATA[========== CASE START ==========
+ID: 402
+TITLE: 更新后查询用例详情成功
+METHOD: GET
+URL: http://127.0.0.1:8081/api/case/2044020952519077890
+HEADERS: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhcGlfdXNlcl8yMDI2MDQxNDE5NTIyMyIsInVpZCI6MjA0NDAyMDk0OTI5Nzg1MjQxOCwiaWF0IjoxNzc2MTY3NTQ1LCJleHAiOjE3NzYxNzQ3NDV9.0rnZQ-n5cfTj6cIFhaTu060biCDnlwDcS2hXpVy2Sxk"}
+PARAMS: null
+STATUS: 200
+BODY: {"code":200,"msg":"操作成功","data":{"caseId":"2044020952519077890","projectId":"2044020950086381569","caseName":"CaseUpdated-20260414195223","caseCode":"CASE-20260414195223","caseLevel":2,"caseStatus":1,"folderPath":"/RootFolderRenamed-20260414195223","mindMapJson":"{\"nodeData\":{\"topic\":\"新用例\",\"id\":\"root\",\"children\":[]}}","createTime":"2026-04-14 19:52:25","updateTime":"2026-04-14 19:52:25"}}
+========== CASE END ==========
+]]></system-out>
+  </testcase>
+  <testcase name="cleanupFlow[com.casemanager.api.model.CaseData@576b7c74](3)" classname="com.casemanager.api.testcases.CleanupApiTest" time="0.051">
+    <system-out><![CDATA[========== CASE START ==========
+ID: 403
+TITLE: 删除非空目录失败
+METHOD: DELETE
+URL: http://127.0.0.1:8081/api/folder/2044020951478890497
+HEADERS: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhcGlfdXNlcl8yMDI2MDQxNDE5NTIyMyIsInVpZCI6MjA0NDAyMDk0OTI5Nzg1MjQxOCwiaWF0IjoxNzc2MTY3NTQ1LCJleHAiOjE3NzYxNzQ3NDV9.0rnZQ-n5cfTj6cIFhaTu060biCDnlwDcS2hXpVy2Sxk"}
+PARAMS: null
+STATUS: 200
+BODY: {"code":400,"msg":"请先移除文件夹下的用例","data":null}
+========== CASE END ==========
+]]></system-out>
+  </testcase>
+  <testcase name="cleanupFlow[com.casemanager.api.model.CaseData@61ff6a49](4)" classname="com.casemanager.api.testcases.CleanupApiTest" time="0.048">
+    <system-out><![CDATA[========== CASE START ==========
+ID: 404
+TITLE: 删除用例成功
+METHOD: DELETE
+URL: http://127.0.0.1:8081/api/case/2044020952519077890
+HEADERS: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhcGlfdXNlcl8yMDI2MDQxNDE5NTIyMyIsInVpZCI6MjA0NDAyMDk0OTI5Nzg1MjQxOCwiaWF0IjoxNzc2MTY3NTQ1LCJleHAiOjE3NzYxNzQ3NDV9.0rnZQ-n5cfTj6cIFhaTu060biCDnlwDcS2hXpVy2Sxk"}
+PARAMS: null
+STATUS: 200
+BODY: {"code":200,"msg":"操作成功","data":null}
+========== CASE END ==========
+]]></system-out>
+  </testcase>
+  <testcase name="cleanupFlow[com.casemanager.api.model.CaseData@7bbfc5ff](5)" classname="com.casemanager.api.testcases.CleanupApiTest" time="0.054">
+    <system-out><![CDATA[========== CASE START ==========
+ID: 405
+TITLE: 删除目录成功
+METHOD: DELETE
+URL: http://127.0.0.1:8081/api/folder/2044020951478890497
+HEADERS: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhcGlfdXNlcl8yMDI2MDQxNDE5NTIyMyIsInVpZCI6MjA0NDAyMDk0OTI5Nzg1MjQxOCwiaWF0IjoxNzc2MTY3NTQ1LCJleHAiOjE3NzYxNzQ3NDV9.0rnZQ-n5cfTj6cIFhaTu060biCDnlwDcS2hXpVy2Sxk"}
+PARAMS: null
+STATUS: 200
+BODY: {"code":200,"msg":"操作成功","data":null}
+========== CASE END ==========
+]]></system-out>
+  </testcase>
+  <testcase name="cleanupFlow[com.casemanager.api.model.CaseData@60cb1ed6](6)" classname="com.casemanager.api.testcases.CleanupApiTest" time="0.046">
+    <system-out><![CDATA[========== CASE START ==========
+ID: 406
+TITLE: 删除项目成功
+METHOD: DELETE
+URL: http://127.0.0.1:8081/api/project/delete/2044020950086381569
+HEADERS: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhcGlfdXNlcl8yMDI2MDQxNDE5NTIyMyIsInVpZCI6MjA0NDAyMDk0OTI5Nzg1MjQxOCwiaWF0IjoxNzc2MTY3NTQ1LCJleHAiOjE3NzYxNzQ3NDV9.0rnZQ-n5cfTj6cIFhaTu060biCDnlwDcS2hXpVy2Sxk"}
+PARAMS: null
+STATUS: 200
+BODY: {"code":200,"msg":"操作成功","data":null}
+========== CASE END ==========
+]]></system-out>
+  </testcase>
+  <testcase name="cleanupFlow[com.casemanager.api.model.CaseData@3bfae028](7)" classname="com.casemanager.api.testcases.CleanupApiTest" time="0.035">
+    <system-out><![CDATA[========== CASE START ==========
+ID: 407
+TITLE: 用户登出成功
+METHOD: POST
+URL: http://127.0.0.1:8081/api/auth/logout
+HEADERS: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhcGlfdXNlcl8yMDI2MDQxNDE5NTIyMyIsInVpZCI6MjA0NDAyMDk0OTI5Nzg1MjQxOCwiaWF0IjoxNzc2MTY3NTQ1LCJleHAiOjE3NzYxNzQ3NDV9.0rnZQ-n5cfTj6cIFhaTu060biCDnlwDcS2hXpVy2Sxk"}
+PARAMS: null
+STATUS: 200
+BODY: {"code":200,"msg":"操作成功","data":null}
+========== CASE END ==========
+]]></system-out>
+  </testcase>
+</testsuite>

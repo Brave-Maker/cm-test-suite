@@ -1,0 +1,65 @@
+[
+  {
+    "id": 401,
+    "title": "更新用例成功",
+    "method": "PUT",
+    "path": "/api/case/update",
+    "headers": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer ${token}\"}",
+    "params": "{\"caseId\":\"${caseId}\",\"caseName\":\"${updatedCaseName}\"}",
+    "expected": "{\"statusCode\":200,\"code\":200}"
+  },
+  {
+    "id": 402,
+    "title": "更新后查询用例详情成功",
+    "method": "GET",
+    "path": "/api/case/${caseId}",
+    "headers": "{\"Authorization\":\"Bearer ${token}\"}",
+    "params": null,
+    "expected": "{\"statusCode\":200,\"code\":200,\"data.caseName\":\"${updatedCaseName}\"}"
+  },
+  {
+    "id": 403,
+    "title": "删除非空目录失败",
+    "method": "DELETE",
+    "path": "/api/folder/${folderId}",
+    "headers": "{\"Authorization\":\"Bearer ${token}\"}",
+    "params": null,
+    "expected": "{\"statusCode\":200,\"code\":400}"
+  },
+  {
+    "id": 404,
+    "title": "删除用例成功",
+    "method": "DELETE",
+    "path": "/api/case/${caseId}",
+    "headers": "{\"Authorization\":\"Bearer ${token}\"}",
+    "params": null,
+    "expected": "{\"statusCode\":200,\"code\":200}"
+  },
+  {
+    "id": 405,
+    "title": "删除目录成功",
+    "method": "DELETE",
+    "path": "/api/folder/${folderId}",
+    "headers": "{\"Authorization\":\"Bearer ${token}\"}",
+    "params": null,
+    "expected": "{\"statusCode\":200,\"code\":200}"
+  },
+  {
+    "id": 406,
+    "title": "删除项目成功",
+    "method": "DELETE",
+    "path": "/api/project/delete/${projectId}",
+    "headers": "{\"Authorization\":\"Bearer ${token}\"}",
+    "params": null,
+    "expected": "{\"statusCode\":200,\"code\":200}"
+  },
+  {
+    "id": 407,
+    "title": "用户登出成功",
+    "method": "POST",
+    "path": "/api/auth/logout",
+    "headers": "{\"Authorization\":\"Bearer ${token}\"}",
+    "params": null,
+    "expected": "{\"statusCode\":200,\"code\":200}"
+  }
+]
